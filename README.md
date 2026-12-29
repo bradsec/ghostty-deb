@@ -136,3 +136,25 @@ The built package (`ghostty-deb-local`) installs Ghostty to `/usr/local/bin/ghos
 - The build staging directory (`~/ghostty-install/deb-build/`) is wiped at the start of each build; the final `.deb` is written to `~/ghostty-install/`.
 - Ghostty source is cloned once to `~/ghostty-install/ghostty` and reused on subsequent `--update` runs.
 - `--update` compares the local `HEAD` against the upstream tracking branch after fetching; if they match, the rebuild is skipped entirely.
+
+---
+
+## Support
+
+If you find this useful, please consider starring the repository. It helps others discover the project. You can also show your support for the development of this project through [Ko-fi](https://ko-fi.com/bradsec).
+
+[Report a problem on GitHub](https://github.com/bradsec/ghostty-deb/issues).
+
+---
+
+## Credits and acknowledgements
+
+- **[Ghostty](https://github.com/ghostty-org/ghostty)** by Mitchell Hashimoto and the Ghostty contributors, MIT. The package includes the terminal, its desktop launcher and icons.
+- **[GTK4 Layer Shell](https://github.com/wmww/gtk4-layer-shell)** by wmww and contributors, MIT. Runtime library.
+- **[GTK 4](https://www.gtk.org/)** by the GTK team, LGPL-2.1-or-later. Runtime library.
+
+---
+
+## Licence
+
+[MIT Licence](LICENSE.txt) © 2026 BRADSEC.
